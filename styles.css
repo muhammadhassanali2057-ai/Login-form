@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+.container{
+    max-width: 400px;
+    height: 400px;
+    margin: 80px auto ;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+#email, #password{
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+}
+#email:focus, #password:focus{
+    border-color: #007BFF;
+    outline-style: none;
+}
+ #password:hover{
+    border-color: #1f1c1c;
+}
+ #email:hover{
+    border-color: #1f1c1c;
+}
+    label{
+        font-size: 18px;
+        margin-top: 5px;
+        display: block; 
+}
+h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: bold;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover{
+    background: #218838;
+}
